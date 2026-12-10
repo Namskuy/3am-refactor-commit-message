@@ -1,5 +1,9 @@
 # The 3 A.M. Refactor Commit Message, in One Line
 
+[![Make.fun](https://make.fun/badge/u-kiencx-the-3-a-m-refactor-commit-message-in-one-line-4133ac15.svg)](https://make.fun/bounty/u-kiencx-the-3-a-m-refactor-commit-message-in-one-line-4133ac15)
+[![Rank](https://make.fun/badge/u-kiencx-the-3-a-m-refactor-commit-message-in-one-line-4133ac15/Namskuy/3am-refactor-commit-message/rank.svg)](https://make.fun/bounty/u-kiencx-the-3-a-m-refactor-commit-message-in-one-line-4133ac15)
+[![Reward](https://make.fun/badge/u-kiencx-the-3-a-m-refactor-commit-message-in-one-line-4133ac15/Namskuy/3am-refactor-commit-message/reward.svg)](https://make.fun/bounty/u-kiencx-the-3-a-m-refactor-commit-message-in-one-line-4133ac15)
+
 Make.fun campaign: [The 3 A.M. Refactor Commit Message, in One Line](https://make.fun/bounty/u-kiencx-the-3-a-m-refactor-commit-message-in-one-line-4133ac15)
 (Growth, program/v1, free entry, $2 pot, top 10 paid).
 
